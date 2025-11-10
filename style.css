@@ -1,0 +1,156 @@
+/* =============================
+   🎨 Variáveis de Cores
+============================= */
+:root {
+  /* Tons de azul — do mais claro ao mais escuro */
+  --azul-1: #f6faff;
+  --azul-2: #dce8f5;
+  --azul-3: #aac4de;
+  --azul-4: #2b4c73;
+
+  /* Tons complementares */
+  --lavanda: #c7b6f0;
+  --lavanda-hover: #b5a4e3;
+  --texto-principal: #324b61;
+  --texto-suave: #48617a;
+  --branco: #ffffff;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--azul-1);
+  color: var(--texto-principal);
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  background-color: var(--azul-2);
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: var(--azul-4);
+}
+
+header p {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: var(--texto-suave);
+}
+
+/* Produtos */
+.produtos {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--azul-4);
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.produto {
+  background-color: var(--branco);
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.produto .imagem {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: var(--azul-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.produto .imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.produto h3 {
+  color: var(--azul-4);
+  font-size: 1.1rem;
+  margin: 0.8rem 0 0.4rem;
+}
+
+.produto p {
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+  margin-bottom: 1rem;
+}
+
+/* Botão Comprar */
+.btn-comprar {
+  background-color: var(--lavanda);
+  color: var(--azul-4);
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-comprar:hover {
+  background-color: var(--lavanda-hover);
+  transform: scale(1.05);
+}
+
+/* Seção sobre */
+.sobre {
+  background-color: var(--azul-2);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.sobre h2 {
+  color: var(--azul-4);
+  margin-bottom: 1rem;
+}
+
+.sobre p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: var(--texto-suave);
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: var(--azul-4);
+}
